@@ -1,8 +1,17 @@
-# System Explanation
+<a name="system-explanation"></a>![System Explanation — A cutaway conveyor shows how a parcel moves through a set of linked parts.](assets/skill-cover.png)
 
-An opt-in agent skill that helps people explain the systems they build: what the parts do, how they communicate, where state lives, and what happens when something fails.
+**System Explanation helps you explain how your own software works, one request at a time.**
 
-The assistant inspects the source. The learner practices explaining it in their own words. You do not need to read or debug code independently to use the skill.
+[Install](#install-locally) · [Turn it on](#on-and-off) · [Example](EXAMPLES.md) · [Verify](#verify-your-installation)
+
+<details>
+<summary><strong>Try tracing a save</strong></summary>
+
+System explanation on. Trace what happens when someone saves an item. Where does the data live, what happens if the write fails and how would I explain that in my own words?
+
+</details>
+
+The assistant inspects the source. You practice explaining how the parts connect, where data lives and what happens when something fails. You decide when to turn explanations on or off.
 
 ## What you get
 
